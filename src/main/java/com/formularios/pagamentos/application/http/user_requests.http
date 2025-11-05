@@ -1,0 +1,42 @@
+### CRIAR USUARIO
+
+POST http://localhost:8080/user
+Content-Type: application/json
+
+{
+"matricula": "2900000003",
+"nome": "Luiz Eduardo cassimiro",
+"email": "luiOz@gmail.com",
+"filial": "JUNDIAI_1200",
+"perfil": "ADMIN",
+"departamento": 1,
+"senha": "123",
+"gestor_matricula": "2903896595"
+}
+
+### LISTAR USUARIOS
+GET  http://localhost:8080/user
+
+### LISTAR USUARIOS POR ID
+GET  http://localhost:8080/user/2
+
+### LISTAR USUARIOS POR MATRICULA
+GET  http://localhost:8080/user/matricula/2903896595
+
+### ALTERAR USUARIO
+PUT  http://localhost:8080/user/2
+Content-Type: application/json
+
+{
+"matricula": "2900000003",
+"nome": "Luiz Eduardo cassimiro teste",
+"email": "luiOzteste@gmail.com",
+"filial": "JUNDIAI_1200",
+"perfil": "USER",
+"departamento": 1,
+"senha": "12345",
+"gestor_matricula": "2903896595"
+}
+
+### REMOVER USUARIO
+DELETE  http://localhost:8080/user/2
